@@ -1,0 +1,14 @@
+{
+  "lettuce_disease9": {
+    "mode": "largest",
+    "ratio": 0.75
+  },
+  "lettuce_disease10": {
+    "mode": "largest",
+    "ratio": 0.75
+  },
+  "tomato_disease19": {
+    "mode": "largest",
+    "ratio": 0.9
+  }
+}

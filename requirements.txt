@@ -1,8 +1,9 @@
-torch
-torchvision
+torch==2.11.0
+torchvision==0.26.0
 pillow
-rfdetr
+rfdetr==1.10.1
 supervision
 fastapi
 uvicorn[standard]
 python-multipart
+PyJWT>=2.10,<3

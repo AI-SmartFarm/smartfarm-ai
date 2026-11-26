@@ -1,0 +1,563 @@
+{
+  "3": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 965,
+        "training_groups": 9,
+        "calibration_images": 41,
+        "calibration_groups": 2,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 628,
+        "training_groups": 9,
+        "calibration_images": 62,
+        "calibration_groups": 2,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 521,
+        "training_groups": 9,
+        "calibration_images": 99,
+        "calibration_groups": 2,
+        "threshold": 0.35,
+        "calibration_result": {
+          "threshold": 0.35,
+          "accepted": 70,
+          "correct": 68,
+          "precision": 0.9714285714285714,
+          "wilson_lower": 0.9016755648760819,
+          "predicted_groups": 2
+        }
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "4": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": false,
+        "reasons": [
+          "insufficient_stage_validation"
+        ],
+        "training_images": 197,
+        "training_groups": 4,
+        "calibration_images": 58,
+        "calibration_groups": 1,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "insufficient_stage_validation"
+        ],
+        "training_images": 343,
+        "training_groups": 4,
+        "calibration_images": 12,
+        "calibration_groups": 1,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": false,
+        "reasons": [
+          "insufficient_stage_validation"
+        ],
+        "training_images": 105,
+        "training_groups": 3,
+        "calibration_images": 18,
+        "calibration_groups": 1,
+        "threshold": 1.01,
+        "calibration_result": null
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "7": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 300,
+        "training_groups": 4,
+        "calibration_images": 171,
+        "calibration_groups": 2,
+        "threshold": 0.9000000000000005,
+        "calibration_result": {
+          "threshold": 0.9000000000000005,
+          "accepted": 23,
+          "correct": 21,
+          "precision": 0.9130434782608695,
+          "wilson_lower": 0.7320359570190598,
+          "predicted_groups": 2
+        }
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 78,
+        "training_groups": 4,
+        "calibration_images": 63,
+        "calibration_groups": 2,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 183,
+        "training_groups": 4,
+        "calibration_images": 52,
+        "calibration_groups": 2,
+        "threshold": 0.35,
+        "calibration_result": {
+          "threshold": 0.35,
+          "accepted": 55,
+          "correct": 50,
+          "precision": 0.9090909090909091,
+          "wilson_lower": 0.8042226375086602,
+          "predicted_groups": 2
+        }
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "8": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 249,
+        "training_groups": 4,
+        "calibration_images": 126,
+        "calibration_groups": 2,
+        "threshold": 0.6500000000000002,
+        "calibration_result": {
+          "threshold": 0.6500000000000002,
+          "accepted": 90,
+          "correct": 78,
+          "precision": 0.8666666666666667,
+          "wilson_lower": 0.7812588689264784,
+          "predicted_groups": 2
+        }
+      },
+      {
+        "risk": 2,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 165,
+        "training_groups": 4,
+        "calibration_images": 106,
+        "calibration_groups": 2,
+        "threshold": 0.6000000000000002,
+        "calibration_result": {
+          "threshold": 0.6000000000000002,
+          "accepted": 45,
+          "correct": 39,
+          "precision": 0.8666666666666667,
+          "wilson_lower": 0.738224177587027,
+          "predicted_groups": 2
+        }
+      },
+      {
+        "risk": 3,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 61,
+        "training_groups": 4,
+        "calibration_images": 35,
+        "calibration_groups": 2,
+        "threshold": 0.35,
+        "calibration_result": {
+          "threshold": 0.35,
+          "accepted": 20,
+          "correct": 20,
+          "precision": 1.0,
+          "wilson_lower": 0.8388698745050667,
+          "predicted_groups": 2
+        }
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "9": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 145,
+        "training_groups": 3,
+        "calibration_images": 70,
+        "calibration_groups": 5,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 246,
+        "training_groups": 3,
+        "calibration_images": 137,
+        "calibration_groups": 5,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 566,
+        "training_groups": 4,
+        "calibration_images": 116,
+        "calibration_groups": 5,
+        "threshold": 0.8250000000000004,
+        "calibration_result": {
+          "threshold": 0.8250000000000004,
+          "accepted": 30,
+          "correct": 26,
+          "precision": 0.8666666666666667,
+          "wilson_lower": 0.7031831605558306,
+          "predicted_groups": 5
+        }
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "10": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 278,
+        "training_groups": 4,
+        "calibration_images": 365,
+        "calibration_groups": 5,
+        "threshold": 0.7000000000000003,
+        "calibration_result": {
+          "threshold": 0.7000000000000003,
+          "accepted": 104,
+          "correct": 91,
+          "precision": 0.875,
+          "wilson_lower": 0.797808355315222,
+          "predicted_groups": 4
+        }
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 341,
+        "training_groups": 4,
+        "calibration_images": 171,
+        "calibration_groups": 5,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 112,
+        "training_groups": 3,
+        "calibration_images": 63,
+        "calibration_groups": 2,
+        "threshold": 1.01,
+        "calibration_result": null
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "15": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": false,
+        "reasons": [
+          "insufficient_stage_validation"
+        ],
+        "training_images": 234,
+        "training_groups": 3,
+        "calibration_images": 10,
+        "calibration_groups": 1,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "insufficient_training_images",
+          "insufficient_stage_validation"
+        ],
+        "training_images": 27,
+        "training_groups": 3,
+        "calibration_images": 0,
+        "calibration_groups": 0,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": false,
+        "reasons": [
+          "insufficient_training_images",
+          "insufficient_stage_validation"
+        ],
+        "training_images": 3,
+        "training_groups": 1,
+        "calibration_images": 0,
+        "calibration_groups": 0,
+        "threshold": 1.01,
+        "calibration_result": null
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "18": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 222,
+        "training_groups": 3,
+        "calibration_images": 95,
+        "calibration_groups": 2,
+        "threshold": 0.5750000000000002,
+        "calibration_result": {
+          "threshold": 0.5750000000000002,
+          "accepted": 50,
+          "correct": 43,
+          "precision": 0.86,
+          "wilson_lower": 0.7381354280147191,
+          "predicted_groups": 2
+        }
+      },
+      {
+        "risk": 2,
+        "enabled": false,
+        "reasons": [
+          "stage_precision_not_validated"
+        ],
+        "training_images": 256,
+        "training_groups": 4,
+        "calibration_images": 88,
+        "calibration_groups": 3,
+        "threshold": 1.01,
+        "calibration_result": null
+      },
+      {
+        "risk": 3,
+        "enabled": false,
+        "reasons": [
+          "insufficient_stage_validation"
+        ],
+        "training_images": 83,
+        "training_groups": 2,
+        "calibration_images": 19,
+        "calibration_groups": 1,
+        "threshold": 1.01,
+        "calibration_result": null
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  },
+  "19": {
+    "schema_version": 1,
+    "mode": "selective",
+    "stages": [
+      {
+        "risk": 1,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 151,
+        "training_groups": 7,
+        "calibration_images": 35,
+        "calibration_groups": 2,
+        "threshold": 0.35,
+        "calibration_result": {
+          "threshold": 0.35,
+          "accepted": 27,
+          "correct": 25,
+          "precision": 0.9259259259259259,
+          "wilson_lower": 0.7663002270926939,
+          "predicted_groups": 2
+        }
+      },
+      {
+        "risk": 2,
+        "enabled": true,
+        "reasons": [],
+        "training_images": 541,
+        "training_groups": 7,
+        "calibration_images": 91,
+        "calibration_groups": 2,
+        "threshold": 0.7250000000000003,
+        "calibration_result": {
+          "threshold": 0.7250000000000003,
+          "accepted": 64,
+          "correct": 55,
+          "precision": 0.859375,
+          "wilson_lower": 0.7538349160536257,
+          "predicted_groups": 2
+        }
+      },
+      {
+        "risk": 3,
+        "enabled": false,
+        "reasons": [
+          "insufficient_stage_validation"
+        ],
+        "training_images": 137,
+        "training_groups": 8,
+        "calibration_images": 13,
+        "calibration_groups": 1,
+        "threshold": 1.01,
+        "calibration_result": null
+      }
+    ],
+    "requirements": {
+      "min_training_images": 50,
+      "min_calibration_images": 20,
+      "min_calibration_groups": 2,
+      "min_accepted_predictions": 20,
+      "min_predicted_groups": 2,
+      "target_precision": 0.85,
+      "min_wilson_lower": 0.65
+    },
+    "behavior": "abstain without renormalizing or mapping an unsupported stage to a remaining stage",
+    "test_used": false
+  }
+}

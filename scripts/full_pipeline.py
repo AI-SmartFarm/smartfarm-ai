@@ -3,7 +3,7 @@
 
 Usage:
   python scripts/full_pipeline.py --image path/to/photo.jpg --crop tomato
-  (defaults point at models/rfdetr-s-synthetic-v5/ and models/severity-v2/)
+  (defaults use models/model_config.json when present)
 """
 import argparse
 import json
@@ -11,21 +11,22 @@ import json
 from PIL import Image
 
 from diagnosis_pipeline import CROPS, DiagnosisPipeline
+from model_settings import model_settings
 
 
 def main():
+    defaults = model_settings()
     ap = argparse.ArgumentParser()
     ap.add_argument("--image", required=True)
     ap.add_argument("--crop", required=True, choices=CROPS,
                     help="Crop grown at this site; predictions for other crops are discarded.")
-    ap.add_argument("--detector", default="models/rfdetr-s-synthetic-v5/last_ema.pth")
-    ap.add_argument("--categories", default="models/rfdetr-s-synthetic-v5/categories.json")
+    ap.add_argument("--detector", default=defaults['detector_path'])
+    ap.add_argument("--categories", default=defaults['categories_path'])
     # checkpoints do not carry the training resolution, so it must match training (640 for this model)
-    ap.add_argument("--resolution", type=int, default=640)
-    ap.add_argument("--severity-dir", default="models/severity-v2",
-                    help="Directory of per-disease severity models (model_{code}.pt + _summary.json).")
-    ap.add_argument("--knowledge", default="data/disease_knowledge.json")
-    # on unseen plants: 0.5 misses 20% of diseased images, 0.15 misses <1% with 1.4% false alarms on healthy ones
+    ap.add_argument("--resolution", type=int, default=defaults['resolution'])
+    ap.add_argument("--severity-dir", default=defaults['severity_dir'],
+                    help="Directory containing per-disease weights and inference policy JSON files.")
+    ap.add_argument("--knowledge", default=defaults['knowledge_path'])
     ap.add_argument("--threshold", type=float, default=0.15)
     # 1 = close-up photos (training domain). For wide shots where a lesion is a small part of the frame use 3.
     # Simulated wide scenes (lesion ~18% of frame): 17% -> 94% correct with tiles=3, at the cost of ~5% false

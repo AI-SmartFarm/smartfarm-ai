@@ -1,0 +1,23 @@
+{
+  "detector_path": "models/rfdetr-s-refined-v6/last_ema.pth",
+  "categories_path": "models/rfdetr-s-refined-v6/categories.json",
+  "severity_dir": "models/severity-v16-presence1",
+  "resolution": 640,
+  "model_version": "rfdetr-v6p1_severity-v16",
+  "experiment": "refinement_20261106",
+  "sha256": {
+    "model_10.pt": "c8a9105928ecbe9b467c7a823e992abd736f7e9fc53b8ef670c85e7dfad40609",
+    "model_15.pt": "44691a70c482aeb38f47a4f5bc4418923c2f0d65e7581f833067b66675643f8b",
+    "model_18.pt": "75abf38179c5837ee517d8da98110dc788c3f8bfab7dd2bb473677e60908c573",
+    "model_19.pt": "73af688e53df8483f394438f9b2245000274e11ff50eb51243c0162d83a112cc",
+    "model_3.pt": "2128946377121bd91d746d24be278e151fc9a88530aac1523c65c3b8628c4c09",
+    "model_4.pt": "ba52e54829b86159febf1c0c11bf4a85486eccb70b3228948e4d307c03796b0c",
+    "model_7.pt": "11e327abcbec2ae478a32056abb88de4adb03f64327085552cbfec5214b07ca8",
+    "model_8.pt": "1de55d4e0393a1632f6eac4102a6593fed12ff60f4d027e94780d8af8f4521e4",
+    "model_9.pt": "74b88d691cebb6fb0b99132a9aaee4abf88b528f1f65446d81fd47542597de99",
+    "_box_policy.json": "3eaba27f528322bd42556d69bb074609df3c0f5f9669e8f0a7d635cc682c2ca0",
+    "_severity_scope.json": "2a8e84d4763a7f93fb89ea950af582dca3aa1a85e6a2121ba42accbe42f714fc",
+    "_detection_policy.json": "601c7ff8bc93deab4df0812c9dabb80d57d7ae4c671a84380db5792d1f65b8b6",
+    "detector": "38b465672049a107141194abadc27d321f0f730d93a20da36aa39aa1d3736214"
+  }
+}

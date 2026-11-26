@@ -1,0 +1,10 @@
+{
+  "mode": "normal_competition",
+  "normal_min": 0.6,
+  "disease_normal_ratio": 0.75,
+  "detector_sha256": "38b465672049a107141194abadc27d321f0f730d93a20da36aa39aa1d3736214",
+  "calibration_only": true,
+  "resolution": 640,
+  "score_threshold": 0.15,
+  "tiles": 1
+}
